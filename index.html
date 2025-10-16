@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diwali Surprise 🎇</title>
+<style>
+  html, body {height:100%;margin:0;font-family:'Comic Sans MS',cursive;background:linear-gradient(to bottom,#2b1055,#7597de);color:#fff;overflow:hidden;}
+  .page {display:none;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:20px;width:100%;height:100vh;position:relative;z-index:1;}
+  .active{display:flex;}
+  h1,h2,p{margin:15px 0;}
+  button{margin:10px;padding:12px 25px;font-size:18px;border:none;border-radius:12px;cursor:pointer;background:#ffdd55;color:#2b1055;transition:0.2s;}
+  button:hover{transform:scale(1.1);background:#ffe486;}
+  input{padding:12px;font-size:18px;border-radius:8px;border:none;text-align:center;}
+  .sparkle, .diya {
+    position:absolute;
+    pointer-events:none;
+    z-index:0;
+    font-size:24px;
+    animation-name:floaty;
+    animation-timing-function: linear;
+  }
+  @keyframes floaty {
+    0% {transform: translateY(100vh) scale(0.5);}
+    100% {transform: translateY(-10vh) scale(1);}
+  }
+</style>
+</head>
+<body>
+
+<!-- Sparkles & Diyas -->
+<div id="background"></div>
+
+<!-- Page 1: Name Input -->
+<div id="page1" class="page active">
+  <h2>Hey! 😇✨ What’s your name?</h2>
+  <input type="text" id="nameInput" placeholder="Your name here 💖" />
+  <br>
+  <button onclick="startAdventure()">Start 🎁</button>
+</div>
+
+<!-- Page 2: Personalized Greeting -->
+<div id="page2" class="page">
+  <h1 id="greeting"></h1>
+  <p>Wishing you a super bright & happy Diwali 🪔🎆💛</p>
+  <button onclick="nextPage(3)">Next ➡️</button>
+</div>
+
+<!-- Page 3: Emoji Pick -->
+<div id="page3" class="page">
+  <h2>Hey <span id="name1"></span> 😜, which emoji describes me best?</h2>
+  <button onclick="nextPage(4)">😎</button>
+  <button onclick="nextPage(4)">😂</button>
+  <button onclick="nextPage(4)">😍</button>
+  <button onclick="nextPage(4)">😇</button>
+  <button onclick="nextPage(4)">🥰</button>
+  <button onclick="nextPage(4)">🤪</button>
+</div>
+
+<!-- Page 4: Diwali Sweet -->
+<div id="page4" class="page">
+  <h2>Pick a Diwali sweet for me 🍬😋</h2>
+  <button onclick="nextPage(5)">Ladoo 😋</button>
+  <button onclick="nextPage(5)">Barfi 🍫</button>
+  <button onclick="nextPage(5)">Gulab Jamun 🍯</button>
+  <button onclick="nextPage(5)">Kaju Katli ✨</button>
+</div>
+
+<!-- Page 5: Would You Rather -->
+<div id="page5" class="page">
+  <h2>Would you rather spend Diwali with me 🎇 or eating sweets 🍫?</h2>
+  <button onclick="nextPage(6)">Watching Fireworks 🎆</button>
+  <button onclick="nextPage(6)">Eating Sweets 🍫</button>
+</div>
+
+<!-- Page 6: Superpower Pick -->
+<div id="page6" class="page">
+  <h2>Pick a superpower for me this Diwali 💥</h2>
+  <button onclick="nextPage(7)">Fly like a kite 🪁</button>
+  <button onclick="nextPage(7)">Glow like a diya 🪔</button>
+  <button onclick="nextPage(7)">Make you smile 😁</button>
+</div>
+
+<!-- Page 7: Firework Type -->
+<div id="page7" class="page">
+  <h2>If I were a firework 🎇, what type would I be?</h2>
+  <button onclick="nextPage(8)">Sparkler ✨</button>
+  <button onclick="nextPage(8)">Rocket 🚀</button>
+  <button onclick="nextPage(8)">Big Bang 💥</button>
+</div>
+
+<!-- Page 8: Guessing Game -->
+<div id="page8" class="page">
+  <h2>Guess what I’m thinking now 🤔</h2>
+  <button onclick="nextPage(9)">Diwali sweets 😋</button>
+  <button onclick="nextPage(9)">You 😏</button>
+  <button onclick="nextPage(9)">School memories 😜</button>
+</div>
+
+<!-- Page 9: Favorite Diwali Vibe -->
+<div id="page9" class="page">
+  <h2>Pick your favorite Diwali vibe 🪔✨</h2>
+  <button onclick="nextPage(10)">Cozy & sweet 🍬</button>
+  <button onclick="nextPage(10)">Bright & crazy 🎆</button>
+  <button onclick="nextPage(10)">Funny & playful 😝</button>
+</div>
+
+<!-- Page 10: Compliment Choice -->
+<div id="page10" class="page">
+  <h2>Which compliment should I give you today 😇?</h2>
+  <button onclick="nextPage(11)">You’re sparkling 💖</button>
+  <button onclick="nextPage(11)">You’re funny 😜</button>
+  <button onclick="nextPage(11)">You’re smart 🧠</button>
+  <button onclick="nextPage(11)">You’re cute 😍</button>
+</div>
+
+<!-- Page 11: Dream Diwali -->
+<div id="page11" class="page">
+  <h2>If we could spend Diwali anywhere, where would it be?</h2>
+  <button onclick="nextPage(12)">Rooftop 🌌</button>
+  <button onclick="nextPage(12)">Home with sweets 🍫</button>
+  <button onclick="nextPage(12)">Park with lights 🏞️</button>
+</div>
+
+<!-- Page 12: Quick Fun Poll -->
+<div id="page12" class="page">
+  <h2>If I were a diya 🪔, would I be…</h2>
+  <button onclick="nextPage(13)">Small & cute ✨</button>
+  <button onclick="nextPage(13)">Bright & loud 🎇</button>
+  <button onclick="nextPage(13)">The one that melts hearts 😍</button>
+</div>
+
+<!-- Page 13: Diwali Dance Choice -->
+<div id="page13" class="page">
+  <h2>Which dance move should I do this Diwali 💃🕺?</h2>
+  <button onclick="nextPage(14)">Sparkle twirl ✨</button>
+  <button onclick="nextPage(14)">Crazy jump 😜</button>
+  <button onclick="nextPage(14)">Chill sway 😎</button>
+</div>
+
+<!-- Page 14: Secret Ask -->
+<div id="page14" class="page">
+  <h2>Do you want to know a secret? 🤫💖</h2>
+  <button onclick="showSecret()">Yes 😇</button>
+  <button onclick="showSecret()">Yes Yes Yes 😜💖</button>
+</div>
+
+<!-- Page 15: Personal Message -->
+<div id="page15" class="page">
+  <h2>Here’s the secret 💖✨</h2>
+  <p id="personalMsg"></p>
+  <button onclick="nextPage(16)">Next ➡️</button>
+</div>
+
+<!-- Page 16: Final Wishes -->
+<div id="page16" class="page">
+  <h1>Happy Diwali <span id="name2"></span> 🪔🎆💛</h1>
+  <p>May your Diwali be as bright and sweet as you! 🍬✨🌸</p>
+  <h2>From: Vivek 😇💌</h2>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+<script>
+let crushName='';
+
+// Start adventure
+function startAdventure(){
+  const val=document.getElementById('nameInput').value.trim();
+  if(!val){alert('Please enter your name 😇');return;}
+  crushName=val;
+  document.getElementById('greeting').innerText=`Hey ${crushName}! 🎉✨`;
+  nextPage(2);
+}
+
+// Page navigation
+function nextPage(n){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.getElementById('page'+n).classList.add('active');
+  if(document.getElementById('name1')) document.getElementById('name1').innerText=crushName;
+  if(document.getElementById('name2')) document.getElementById('name2').innerText=crushName;
+}
+
+// Show secret message
+function showSecret(){
+  nextPage(15);
+  document.getElementById('personalMsg').innerText=
+    `Aap na thodo sambhal kr rhena 😇💖✨🍬🪔\nLog aapko phatka samjh krr phhod na de 😜🫶🌸🎆💫🍭`;
+}
+
+// Confetti on final page
+document.getElementById('page16').addEventListener('click',()=>{
+  confetti({particleCount:200,spread:100,origin:{y:0.6}});
+});
+
+// Floating sparkles and diyas
+const bg = document.getElementById('background');
+const emojis = ['✨','🪔','💫','🌸','🎆','🍬'];
+for(let i=0;i<30;i++){
+  const span = document.createElement('span');
+  span.innerText = emojis[Math.floor(Math.random()*emojis.length)];
+  span.className = Math.random()<0.5?'sparkle':'diya';
+  span.style.left = Math.random()*100 + 'vw';
+  span.style.fontSize = 16 + Math.random()*24 + 'px';
+  span.style.animationDuration = 5 + Math.random()*7 + 's';
+  span.style.opacity = 0.7 + Math.random()*0.3;
+  bg.appendChild(span);
+}
+</script>
+</body>
+</html>
+    
+  </body>
+  
+</html>
